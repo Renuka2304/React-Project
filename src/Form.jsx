@@ -10,26 +10,26 @@ const Form=()=>
        <div className="container form-2 pt-5">
          <h2 className="ff text-center">Table Reservation</h2>
         <div className="input-group mb-3 pt-5 pb-2">
-        <span className="input-group-text"><i class="bi bi-person"></i></span>
+        <span className="input-group-text"><i className="bi bi-person"></i></span>
         <input type="text" placeholder="Your Name"  className="form-control"/>
         </div>
         <div className="input-group mb-3 pt-2 pb-2">
-        <span className="input-group-text"><i class="bi bi-telephone"></i></span>
+        <span className="input-group-text"><i className="bi bi-telephone"></i></span>
         <input type="tel" placeholder="Phone No"  className="form-control"/>
         </div>
         <div className="d-md-flex gap-lg-4 pt-2 pb-2">
         <div className="input-group mb-3">
-        <span className="input-group-text"><i class="bi bi-calendar2"></i></span>
+        <span className="input-group-text"><i className="bi bi-calendar2"></i></span>
         <input type="text" placeholder="Date"  className="form-control"/>
         </div>
         <div className="input-group mb-3">
-        <span className="input-group-text"><i class="bi bi-clock"></i></span>
+        <span className="input-group-text"><i className="bi bi-clock"></i></span>
         <input type="text" placeholder="Time"  className="form-control"/>
         </div>
         </div>
         <div>
-        <select class="form-select pt-2 pb-2">
-        <option selected>Person 1</option>
+        <select className="form-select pt-2 pb-2" defaultValue="Person 1">
+        <option value="Person 1">Person 1</option>
         <option value="1">Person 2</option>
         <option value="2">Person 3</option>
         <option value="3">Person 4+</option>
