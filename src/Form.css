@@ -3,20 +3,23 @@
 .formbg
 {
     background-image: url("/Images/Background/form-bg.jpg");
-    height: 100vh;
+    min-height: 100vh;
     width: 100%;
     background-position: center;
     background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
 }
 
 .form-1
 {
     width: 90%;
+    max-width: 560px;
     margin: 0 auto;
-    position: relative;
-    top: 10%;
-    height: 80%;
-    border-radius: 20%;
+    padding-bottom: 2rem;
+    border-radius: 28px;
 }
 
 .form-2
@@ -45,18 +48,51 @@
     background-color: black;
 }
 
-@media (min-width:992px)
+/* gap between Date and Time when they sit side by side (tablet) */
+@media (min-width: 768px)
 {
-
-.form-1
-{
-    position: relative;
-    top: 10%;
-    width: 30%;
-    left: 30%;
-    right: 10%;
-    height: 80%;
-    border-radius: 20%;
+    .form-2 .d-md-flex
+    {
+        gap: 1rem;
+    }
 }
 
+/* ---------- Small phones ---------- */
+@media (max-width: 575px)
+{
+    .form-1
+    {
+        width: 94%;
+    }
+
+    .form-2
+    {
+        width: 92%;
+    }
+
+    .btn-1
+    {
+        width: 100% !important;
+    }
+}
+
+/* ---------- Desktop (992px and up): card on the right ---------- */
+@media (min-width:992px)
+{
+    .formbg
+    {
+        padding: 10vh 0;
+    }
+
+    .form-1
+    {
+        position: relative;
+        width: 30%;
+        min-width: 380px;
+        max-width: none;
+        left: 30%;
+        min-height: 80vh;
+        padding-bottom: 2rem;
+        border-radius: 20%;
+    }
 }
