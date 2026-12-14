@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Birthstone&family=Bitcount+Single+Ink:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Notable&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quintessential&family=Tangerine:wght@400;700&display=swap');
+
+.bg-1{
+    background-image: url("/Images/Background/hero1.jpg");
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    animation: change 15s infinite ease-in ;
+}
+
+.hero-sec1
+{
+    position: relative;
+    top: 40px;
+}
+
+@keyframes change{
+    0%
+    {
+        background-image:linear-gradient(to right, rgba(0,5,0,0.5), rgba(0,0,0,0.3)),url(/Images/Background/hero1.jpg);
+    }
+    20%
+    {
+        background-image:linear-gradient(to right, rgba(0,5,0,0.3), rgba(0,0,0,0.3)),url(/Images/Background/hero2.jpg);
+    }
+    40%
+    {
+        background-image:linear-gradient(to right, rgba(0,5,0,0.3), rgba(0,0,0,0.3)),url(/Images/Background/hero3.jpg);
+    }
+    60%
+    {
+        background-image:linear-gradient(to right, rgba(0,5,0,0.3), rgba(0,0,0,0.3)),url(/Images/Background/hero2.jpg);
+    }
+    80%
+    {
+        background-image:linear-gradient(to right, rgba(0,5,0,0.3), rgba(0,0,0,0.3)),url(/Images/Background/hero3.jpg);
+    }
+    100%
+    {
+        background-image:linear-gradient(to right, rgba(0,5,0,0.3), rgba(0,0,0,0.3)),url(/Images/Background/hero1.jpg);
+    };
+}
+
+@media (min-width:992px)
+{
+    .paragraph1
+{
+  font-family: "Tangerine", cursive;
+  font-style: normal;
+  font-size: 120px;
+}
+
+.paragraph2
+{
+    font-size: 100px;
+    position: relative;
+    bottom: 70px;
+}
+}

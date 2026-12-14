@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Birthstone&family=Bitcount+Single+Ink:wght@100..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Notable&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quintessential&display=swap');
+
+.titleee
+{
+  font-family: "Newsreader", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.btn-1
+{
+    background-color: orangered;
+    font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.btn-1:hover
+{
+    background-color: black;
+}

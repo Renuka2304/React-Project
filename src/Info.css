@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Birthstone&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Notable&family=Quintessential&display=swap');
+
+
+.btn-hover
+{
+    transition: all 0.4s;
+    cursor: pointer;
+}
+
+.btn-hover:hover
+{
+    transform: scale(1.2,1.2);
+}
+
+.head1
+{
+  font-family: "Newsreader", serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.para1
+{
+  font-family: "Birthstone", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: x-large;
+}
+
+.btn-1
+{
+    background-color: orangered;
+    font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.btn-1:hover
+{
+    background-color: black;
+}

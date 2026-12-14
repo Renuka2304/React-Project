@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Notable&family=Quintessential&display=swap');
+
+.formbg
+{
+    background-image: url("/Images/Background/form-bg.jpg");
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+
+.form-1
+{
+    width: 90%;
+    margin: 0 auto;
+    position: relative;
+    top: 10%;
+    height: 80%;
+    border-radius: 20%;
+}
+
+.form-2
+{
+    width: 90%;
+    margin: 0 auto;
+}
+
+.btn-1
+{
+    background-color: orangered;
+    font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ff
+{
+    font-family: "Quintessential", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.btn-1:hover
+{
+    background-color: black;
+}
+
+@media (min-width:992px)
+{
+
+.form-1
+{
+    position: relative;
+    top: 10%;
+    width: 30%;
+    left: 30%;
+    right: 10%;
+    height: 80%;
+    border-radius: 20%;
+}
+
+}
